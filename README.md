@@ -162,12 +162,9 @@ S3 Bucket
 │   └── shipments/
 │       └── year=YYYY/month=MM/day=DD/hour=HH/minute=MM/
 │
-├── curated/
-│   └── shipments_reports/
-│       └── Business analytics CSV reports
-│
-└── results/
-    └── Athena query results
+└── curated/
+    └── shipments_reports/
+        └── Business analytics CSV reports
 ```
 
 ## Key Features
